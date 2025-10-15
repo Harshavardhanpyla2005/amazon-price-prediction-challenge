@@ -1,0 +1,12 @@
+# Virtual Environment
+venv_tf/
+
+# Datasets, Images, and Outputs
+dataset/
+product_images/
+*.csv
+*.zip
+*.npy
+
+# Python cache
+__pycache__/
